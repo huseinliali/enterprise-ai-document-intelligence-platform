@@ -10,4 +10,8 @@
     <ProjectReference Include="..\DocuMind.Domain\DocuMind.Domain.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Features\" />
+  </ItemGroup>
+
 </Project>
